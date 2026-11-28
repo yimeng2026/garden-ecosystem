@@ -134,6 +134,8 @@ assert result["executed"] is False
 | `numerically_reproduced` | 固定版本与输入下数值复现 | 全域普遍成立 |
 | `externally_validated` | 有明确独立实验或评审来源 | 永久不可推翻 |
 
+证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
+
 ## 调研、版本与许可证
 
 - [广泛调研与整体设计（Markdown）](research/landscape.md)
