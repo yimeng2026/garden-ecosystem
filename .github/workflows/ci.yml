@@ -1,0 +1,23 @@
+name: garden-ecosystem
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: SID evidence gate selftest (single source: evidence-schema)
+        run: |
+          curl -sSL -o /tmp/synthesis_check.py \
+            https://raw.githubusercontent.com/yimeng2026/evidence-schema/main/tools/synthesis_check.py
+          python3 /tmp/synthesis_check.py selftest
