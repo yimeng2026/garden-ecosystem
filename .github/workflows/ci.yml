@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: SID evidence gate selftest (single source: evidence-schema)
+      - name: "SID evidence gate selftest (single source: evidence-schema)"
         run: |
           curl -sSL -o /tmp/synthesis_check.py \
             https://raw.githubusercontent.com/yimeng2026/evidence-schema/main/tools/synthesis_check.py
